@@ -94,7 +94,7 @@ To perform an in-depth analysis of supermarket sales data and extract meaningful
 ## 🧾 Deliverables  
 - 📘 **Project Report:** [Supermarket Store Analysis Report.pdf](Supermarket%20Store%20Analysis%20Report.pdf)  
 - 📄 **Project Brief:** [Project Brief.docx](Project%20Brief.docx)  
-- 📊 **Interactive Dashboard:** Power BI `.pbix` file or Power BI Service link  
+- 📊 **Interactive Dashboard:** [Power BI `.pbix` file or Power BI Service link](https://app.powerbi.com/view?r=eyJrIjoiNTBiMTg3YWEtYjcxZi00OGM2LTkyYWMtMDY3YWQzNTZmYTUxIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)  
 
 ---
 
